@@ -1,4 +1,4 @@
-# 10 Best Web Scraping Tools in 2026
+# 11 Best Web Scraping Tools in 2026
 
 <p align="center">
   <a href="https://www.scrapingbee.com/blog/web-scraping-tools/">
@@ -180,7 +180,24 @@ User-friendly interface with cloud automation features.
 - Limited effectiveness against strong anti-bot systems
 - Not suitable for very large-scale scraping
 
-## 9. Web Scraper (Browser Extension)
+## 9. [Thunderbit](https://thunderbit.com/) – AI Web Scraper for Business Teams
+
+Thunderbit is an AI web scraper for non-technical business teams. It is available as a browser extension and web app, with API and MCP options for more technical workflows, and focuses on turning live websites into structured tables without writing code or configuring scraping infrastructure.
+
+### Use Cases
+- Sales and GTM lead research
+- E-commerce product and price monitoring
+- Market research from directories, listings, and search results
+- Spreadsheet-ready extraction from paginated pages and detail pages
+
+### Why It’s Good
+Thunderbit fills a gap between developer-first scraping APIs and traditional visual scraper builders. Its AI-assisted workflow is useful when business users need quick website-to-table extraction, while its broader product surface gives technical teams a path to connect scraping workflows to other systems.
+
+### Potential Drawbacks
+- Not a replacement for enterprise proxy or anti-bot infrastructure
+- Less suited to highly customized, large-scale developer pipelines than API-first platforms
+
+## 10. Web Scraper (Browser Extension)
 
 Web Scraper is a Chrome-based extension that enables sitemap-based scraping.
 
@@ -195,7 +212,7 @@ Easy to use and ideal for beginners.
 - Limited scalability
 - Not effective for complex or protected websites
 
-## 10. BeautifulSoup (Python Library)
+## 11. BeautifulSoup (Python Library)
 
 <img width="714" height="374" alt="BeautifulSoup Python Library" src="https://github.com/user-attachments/assets/cc015a0f-ec7b-487e-9cce-003ea7bf0a7a" />
 
